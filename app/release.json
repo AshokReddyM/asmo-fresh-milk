@@ -2,9 +2,9 @@
   "site": "https://asmofresh.com/app/",
   "staff": "https://asmofresh.com/app/#staff",
   "confirmation": "https://asmofresh.com/app/confirm.html",
-  "version": "0.6.7",
-  "design": "Time-aware milk journey, delivery calendar, readable dates, referral card, compact buffalo delivery card and dedicated desktop customer layout",
-  "release": "2026-11-24",
+  "version": "0.6.8",
+  "design": "Customer wallet setup card, animated farm-to-door milk status, 9 AM delayed state, past delivery exception, readable dates, and dedicated desktop customer layout",
+  "release": "2026-11-30",
   "backend": "Supabase with authenticated row-level access",
   "login": "One mobile OTP flow; account and role are committed together after server verification"
 }
